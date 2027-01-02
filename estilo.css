@@ -145,10 +145,9 @@ h3 { font-size: 21px; line-height: 1.3; letter-spacing: -0.01em; }
 .contato h2 { color: #fff; max-width: 13em; }
 .contato__grade { display: flex; justify-content: space-between; align-items: center; gap: 40px 64px; }
 .contato__grade > div:first-child p { margin-top: 18px; font-size: 18px; max-width: 30em; }
-.contato__acao { display: grid; gap: 12px; min-width: min(360px, 100%); }
+.contato__acao { display: grid; gap: 12px; min-width: min(300px, 100%); }
 .contato__acao p { color: #fff; font-weight: 600; }
-.zap { justify-content: space-between; flex-wrap: wrap; gap: 2px 20px; min-height: 58px; }
-.zap span + span { font-weight: 500; }
+.zap { min-height: 54px; }
 .rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; margin-top: var(--respiro); padding-block: 28px; border-top: 1px solid #2C3846; font-size: 15px; }
 
 @media (max-width: 960px) {
