@@ -222,9 +222,9 @@
         <p>Conte o que a sua empresa vende, em qual cidade fica e se já tem fotos e logotipo.</p>
       </div>
       <div class="contato__acao">
-        <a class="botao botao--claro" id="botao-whatsapp" href="#contato" hidden>Chamar no WhatsApp</a>
-        <a class="botao botao--claro" id="botao-email" href="mailto:islemejadach@gmail.com?subject=Or%C3%A7amento%20de%20site">Enviar e-mail</a>
-        <p>islemejadach@gmail.com</p>
+        <p>Chame no WhatsApp</p>
+        <a class="botao botao--claro zap" href="https://wa.me/5573982072852?text=Ol%C3%A1%21%20Vi%20o%20portf%C3%B3lio%20da%20Nextec%20e%20gostaria%20de%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener"><span>Isleme Santos</span><span>(73) 98207-2852</span></a>
+        <a class="botao botao--claro zap" href="https://wa.me/5573998378860?text=Ol%C3%A1%21%20Vi%20o%20portf%C3%B3lio%20da%20Nextec%20e%20gostaria%20de%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener"><span>Philipe Santana</span><span>(73) 99837-8860</span></a>
       </div>
     </div>
     <div class="rodape">
@@ -235,19 +235,6 @@
 </footer>
 
 <script>
-  // Seu WhatsApp: escreva só os números, com 55 e DDD. Exemplo de formato: 55 + DDD + número.
-  // Enquanto estiver vazio, o botão de WhatsApp não aparece na página.
-  const MEU_WHATSAPP = "";
-
-  if (MEU_WHATSAPP) {
-    const zap = document.getElementById("botao-whatsapp");
-    zap.href = "https://wa.me/" + MEU_WHATSAPP + "?text=" + encodeURIComponent("Olá! Vi seu portfólio e gostaria de um orçamento de site.");
-    zap.target = "_blank";
-    zap.rel = "noopener";
-    zap.hidden = false;
-    document.getElementById("botao-email").classList.replace("botao--claro", "botao--linha-clara");
-  }
-
   const abas = [...document.querySelectorAll('[role="tab"]')];
   function mostrar(aba, focar) {
     abas.forEach((a) => {
